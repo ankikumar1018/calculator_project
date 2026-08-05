@@ -19,3 +19,4 @@ git init --> Initilize a git repository (it creates a .git file inside the curre
 .gitignore -> any file/folder which I don't want to be part of my remote repository, I can add that in my .gitignore file to not include that.
 git status -> It shows the current changes status
 git add . -> It changes the status of the untracked file to staged changes
+git commit -m "git tutorial" -> Commit is used to commit the staged changes, "-m" stands for the commit message.
