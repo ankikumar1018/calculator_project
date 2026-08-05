@@ -20,3 +20,7 @@ git init --> Initilize a git repository (it creates a .git file inside the curre
 git status -> It shows the current changes status
 git add . -> It changes the status of the untracked file to staged changes
 git commit -m "git tutorial" -> Commit is used to commit the staged changes, "-m" stands for the commit message.
+push an existing repository from the command line
+git remote add origin https://github.com/ankikumar1018/calculator_project.git
+git branch -M master
+git push -u origin master
